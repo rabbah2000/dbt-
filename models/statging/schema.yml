@@ -1,0 +1,11 @@
+version: 1
+
+models:
+  - name: stg_coordones
+    description: "Vue de la seed dim_clients"
+    columns:
+      - name: age
+        description: "Identifiant unique du client"
+        tests:
+          - unique
+          - not_null
